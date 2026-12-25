@@ -1,85 +1,20 @@
-# Rahul's Portfolio Website
+# Rahul Kumar — Portfolio & RigelSpur (100 Days, 100 Tools)
 
-A modern, premium portfolio website for a freelance web developer based in Lucknow, UP.
+Personal developer portfolio and live directory for the **RigelSpur — 100 Days, 100 Tools** challenge.
 
-## Features
+- **Live Site:** https://web-portfolio-lovat-beta.vercel.app
+- **Stack:** React 18, Vite, Tailwind CSS, Framer Motion
 
-- 🎨 Dark theme with electric blue/purple gradients
-- ✨ Smooth scroll animations with Framer Motion
-- 💎 Glassmorphism UI cards
-- 📱 Mobile-first responsive design
-- ⚡ Built with React + Vite + Tailwind CSS
-- 🚀 Deploy-ready for GitHub Pages or Vercel
+## Updating Tools Daily
 
-## Getting Started
+Edit `src/data/toolsData.js` to add or update each daily tool (`Planned` → `In Progress` → `Deployed` → `Completed`), along with its live URL and GitHub link, then push to `main`.
 
-### Installation
+To enable direct WhatsApp or email buttons in the contact section, set `contactEmail` and `whatsappNumber` inside `src/config/siteConfig.js`.
+
+## Local Development
 
 ```bash
 npm install
-```
-
-### Development
-
-```bash
 npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173) in your browser.
-
-### Build for Production
-
-```bash
 npm run build
 ```
-
-### Preview Production Build
-
-```bash
-npm run preview
-```
-
-## Deployment
-
-### Deploy to Vercel
-
-1. Push your code to GitHub
-2. Import your repository on [Vercel](https://vercel.com)
-3. Vercel will auto-detect Vite and deploy
-
-### Deploy to GitHub Pages
-
-1. Update `vite.config.js` base to your repo name: `base: '/your-repo-name/'`
-2. Install gh-pages: `npm install --save-dev gh-pages`
-3. Add to package.json scripts:
-   ```json
-   "predeploy": "npm run build",
-   "deploy": "gh-pages -d dist"
-   ```
-4. Run: `npm run deploy`
-
-## Customization
-
-### Update WhatsApp Number
-
-Edit `src/components/WhatsAppButton.jsx` and replace `91XXXXXXXXXX` with your actual WhatsApp number.
-
-### Update Email
-
-Edit `src/components/Contact.jsx` and replace `rahul@example.com` with your actual email.
-
-### Add Real Project Links
-
-Edit `src/components/Portfolio.jsx` and add actual project URLs to the "View Site" buttons.
-
-## Tech Stack
-
-- React 18
-- Vite
-- Tailwind CSS
-- Framer Motion
-- Modern ES6+ JavaScript
-
-## License
-
-MIT

@@ -3,10 +3,16 @@
 @tailwind utilities;
 
 @layer base {
-  * {
-    @apply scroll-smooth;
+  html {
+    scroll-behavior: smooth;
   }
-  
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
   body {
     @apply bg-gray-950 text-gray-100 antialiased;
   }
@@ -16,8 +22,8 @@
   .glass {
     @apply bg-white/5 backdrop-blur-xl border border-white/10;
   }
-  
+
   .glow {
-    box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.45);
   }
 }
