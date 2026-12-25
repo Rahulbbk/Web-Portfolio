@@ -32,7 +32,7 @@ export const dailyTools = [
     problem:
       'Real-time word, character, reading time, and social/SERP limit checks without ad clutter.',
     stack: ['HTML5', 'CSS3', 'Vanilla JS'],
-    liveUrl: 'https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/',
+    liveUrl: '',
     sourceUrl: '',
     highlight: 'Up Next'
   },
@@ -45,7 +45,7 @@ export const dailyTools = [
     problem:
       'Instant switching between camelCase, snake_case, Title Case, kebab-case, and Sentence case.',
     stack: ['HTML5', 'CSS3', 'Vanilla JS'],
-    liveUrl: 'https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/',
+    liveUrl: '',
     sourceUrl: '',
     highlight: 'Planned'
   },
@@ -58,7 +58,7 @@ export const dailyTools = [
     problem:
       'Privacy-first SVG/PNG QR codes for URLs, Wi-Fi, and contacts with no expiring redirects.',
     stack: ['HTML5', 'CSS3', 'Vanilla JS'],
-    liveUrl: 'https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/',
+    liveUrl: '',
     sourceUrl: '',
     highlight: 'Planned'
   },
@@ -71,7 +71,7 @@ export const dailyTools = [
     problem:
       'Beautify, minify, validate syntax errors, and inspect JSON trees 100% client-side.',
     stack: ['HTML5', 'CSS3', 'Vanilla JS'],
-    liveUrl: 'https://rahulbbk.github.io/100-days-100-tools/tools/day-01-cleanpaste/',
+    liveUrl: '',
     sourceUrl: '',
     highlight: 'Planned'
   }
