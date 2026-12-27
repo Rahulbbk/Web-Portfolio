@@ -14,7 +14,7 @@ export const dailyTools = [
     day: 1,
     slug: 'day-01-cleanpaste',
     name: 'CleanPaste — Text Cleaner',
-    status: 'Deployed',
+    status: 'Completed',
     category: 'Writing & SEO',
     problem:
       'Strips ChatGPT Markdown, broken PDF line wraps, HTML tags, smart quotes, and invisible zero-width Unicode (U+200B, U+00A0, BOM) in one click.',
