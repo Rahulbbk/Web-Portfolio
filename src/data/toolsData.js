@@ -1,6 +1,6 @@
 export const challengeMeta = {
   totalDays: 100,
-  currentDay: 1,
+  currentDay: 2,
   targetMilestone: 'Day 30: 30 Tools • 60 Videos • First Paying Customer'
 }
 
@@ -25,16 +25,16 @@ export const dailyTools = [
   },
   {
     day: 2,
-    slug: 'day-02-word-counter',
-    name: 'Word & Character Counter',
-    status: 'Planned',
+    slug: 'day-02-wordpulse',
+    name: 'WordPulse — Word & Script Counter',
+    status: 'Deployed',
     category: 'Writing & SEO',
     problem:
-      'Real-time word, character, reading time, and social/SERP limit checks without ad clutter.',
+      'Counts words, Google SERP title pixel width (~600px), Instagram/YouTube/LinkedIn/X cutoffs, readability, and 150 WPM Shorts script pacing.',
     stack: ['HTML5', 'CSS3', 'Vanilla JS'],
-    liveUrl: '',
-    sourceUrl: '',
-    highlight: 'Up Next'
+    liveUrl: 'https://rahulbbk.github.io/100-days-100-tools/tools/day-02-wordpulse/',
+    sourceUrl: 'https://github.com/Rahulbbk/100-days-100-tools/tree/main/tools/day-02-wordpulse',
+    highlight: 'Google Pixel Width + 150 WPM Shorts Timer'
   },
   {
     day: 3,
